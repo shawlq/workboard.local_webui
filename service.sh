@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 
 NAME="LocalWebui"
 CONTAINER_NAME="${CONTAINER_NAME:-open-webui}"
-HOST_PORT="${HOST_PORT:-13000}"
+HOST_PORT="${HOST_PORT:-12003}"
 START_SCRIPT="${START_SCRIPT:-/home/atom/workdir/workboard/notes/scripts/launcher/start_webui.sh}"
 
 container_exists() {
